@@ -43,7 +43,7 @@ jobs:
       tag: ${{ steps.tag.outputs.tag }}
     steps:
       - name: Check out the validated commit
-        uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd #v6.0.2
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 #v7.0.1
         with:
           ref: ${{ inputs.source-sha }}
           fetch-depth: 0
@@ -70,7 +70,7 @@ jobs:
       - name: Run semantic-release
         # Configuration lives in the committed release.config.js, so a release can be
         # reproduced from the source tree alone.
-        uses: cycjimmy/semantic-release-action@b12c8f6015dc215fe37bc154d4ad456dd3833c90 #v6.0.0
+        uses: cycjimmy/semantic-release-action@ad51787758d9654d5a75150a89a6fa9b3ccef95e #v8.1.4
         with:
           extra_plugins: |
             @semantic-release/exec
